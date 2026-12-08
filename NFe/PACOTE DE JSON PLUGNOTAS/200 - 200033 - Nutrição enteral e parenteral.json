@@ -1,0 +1,198 @@
+[
+  {
+    "idIntegracao": "RTC-55-200033-JSON01",
+    "itens": [
+      {
+        "tributos": {
+          "icms": {
+            "origem": "0",
+            "cst": "00",
+            "baseCalculo": {
+              "modalidadeDeterminacao": 3,
+              "valor": 100.0
+            },
+            "aliquota": 19.5,
+            "valor": 19.5
+          },
+          "pis": {
+            "cst": "01",
+            "baseCalculo": {
+              "valor": 80.5
+            },
+            "aliquota": 1.65,
+            "valor": 1.33
+          },
+          "cofins": {
+            "cst": "01",
+            "baseCalculo": {
+              "valor": 80.5
+            },
+            "aliquota": 7.6,
+            "valor": 6.12
+          },
+          "ibscbs": {
+            "cst": "200",
+            "classificacao": "200033",
+            "baseCalculo": 73.05,
+            "uf": {
+              "aliquota": 0.1,
+              "reducao": {
+                "aliquota": 60.0,
+                "aliquotaEfetiva": 0.04
+              },
+              "valor": 0.03
+            },
+            "municipio": {
+              "aliquota": 0.0,
+              "reducao": {
+                "aliquota": 60.0,
+                "aliquotaEfetiva": 0.0
+              },
+              "valor": 0.0
+            },
+            "valorIbs": 0.03,
+            "cbs": {
+              "aliquota": 0.9,
+              "reducao": {
+                "aliquota": 60.0,
+                "aliquotaEfetiva": 0.36
+              },
+              "valor": 0.26
+            }
+          }
+        },
+        "codigo": "TESTE-200033",
+        "codigoBarras": "SEM GTIN",
+        "descricao": "PRODUTO FICTICIO 200033",
+        "ncm": "39269090",
+        "cfop": "5102",
+        "unidade": {
+          "comercial": "UN",
+          "tributavel": "UN"
+        },
+        "quantidade": {
+          "comercial": 1.0,
+          "tributavel": 1.0
+        },
+        "valorUnitario": {
+          "comercial": 100.0,
+          "tributavel": 100.0
+        },
+        "valor": 100.0,
+        "codigoBarrasTributavel": "SEM GTIN",
+        "compoeTotal": true,
+        "valorTotal": 100.0
+      }
+    ],
+    "pagamentos": [
+      {
+        "meio": "01",
+        "valor": 100.0
+      }
+    ],
+    "versaoManual": "4.00",
+    "codigo": "00000046",
+    "natureza": "OPERACAO FICTICIA DE TESTE",
+    "serie": "100",
+    "dataEmissao": "2026-12-07T14:30:00-03:00",
+    "saida": true,
+    "codigoIdentificacaoDestino": "1",
+    "codigoMunicipioFatoGerador": "4115200",
+    "tipoImpressao": 1,
+    "tipoEmissao": "1",
+    "finalidade": "1",
+    "consumidorFinal": false,
+    "presencial": 9,
+    "intermediador": 0,
+    "emitente": {
+      "cpfCnpj": "29062609000177",
+      "razaoSocial": "S5 NEGOCIOS DIGITAIS LTDA",
+      "nomeFantasia": "S5 NEGOCIOS DIGITAIS LTDA",
+      "endereco": {
+        "logradouro": "Rua Vitorios Balani",
+        "numero": "1211",
+        "bairro": "Zona 05",
+        "codigoCidade": "4115200",
+        "descricaoCidade": "MARINGA",
+        "estado": "PR",
+        "cep": "87015310",
+        "codigoPais": "1058",
+        "descricaoPais": "BRASIL"
+      },
+      "telefone": {
+        "ddd": "44",
+        "numero": "998069874"
+      },
+      "inscricaoEstadual": "9098793965",
+      "regimeTributario": 3
+    },
+    "destinatario": {
+      "cpfCnpj": "29062609000177",
+      "razaoSocial": "NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL",
+      "endereco": {
+        "logradouro": "AVENIDA",
+        "numero": "882",
+        "bairro": "CENTRO",
+        "codigoCidade": "4115200",
+        "descricaoCidade": "MARINGA",
+        "estado": "PR",
+        "cep": "87020025",
+        "codigoPais": "1058",
+        "descricaoPais": "Brasil"
+      },
+      "indicadorInscricaoEstadual": 1,
+      "inscricaoEstadual": "9098793965",
+      "email": "email@gmail.com"
+    },
+    "total": {
+      "baseCalculoIcms": 100.0,
+      "valorIcms": 19.5,
+      "valorIcmsDesonerado": 0.0,
+      "valorFcp": 0.0,
+      "baseCalculoIcmsSt": 0.0,
+      "valorIcmsSt": 0.0,
+      "valorFcpSt": 0.0,
+      "valorFcpStRetido": 0.0,
+      "valorProdutosServicos": 100.0,
+      "valorFrete": 0.0,
+      "valorSeguro": 0.0,
+      "valorDesconto": 0.0,
+      "valorIi": 0.0,
+      "valorIpi": 0.0,
+      "valorIpiDevolvido": 0.0,
+      "valorPis": 1.33,
+      "valorCofins": 6.12,
+      "valorOutros": 0.0,
+      "valorNfe": 100.0,
+      "baseCalculoIbsCbs": 73.05,
+      "valorDiferimentoIbsUF": 0.0,
+      "valorDevolucaoIbsUF": 0.0,
+      "valorIbsUF": 0.03,
+      "valorDiferimentoIbsMunicipio": 0.0,
+      "valorDevolucaoIbsMunicipio": 0.0,
+      "valorIbsMunicipio": 0.0,
+      "valorIbs": 0.03,
+      "valorIbsCreditoPresumido": 0.0,
+      "valorIbsCreditoPresumidoSuspensao": 0.0,
+      "valorCbsDiferimento": 0.0,
+      "valorCbsDevolucao": 0.0,
+      "valorCbs": 0.26,
+      "valorCbsCreditoPresumido": 0.0,
+      "valorCbsCreditoPresumidoSuspensao": 0.0,
+      "valorIbsCbsIs": 100.0
+    },
+    "transporte": {
+      "modalidadeFrete": "9"
+    },
+    "informacoesComplementares": "MOCK SEM VALOR FISCAL. CST 200 cClassTrib 200033. NAO TRANSMITIR. Revisar aplicabilidade, grupos e valores.",
+    "responsavelTecnico": {
+      "cpfCnpj": "08187168000160",
+      "nome": "TecnoSpeed",
+      "email": "contato@tecnospeed.com.br",
+      "telefone": {
+        "ddd": "44",
+        "numero": "30379500"
+      }
+    }
+  }
+]
